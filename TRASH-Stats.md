@@ -45,4 +45,4 @@
 
 ### Other Gimme Links
 * [Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links)
-* [Adding Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links)
+* [Adding Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links#how-to-make-gimme-links)

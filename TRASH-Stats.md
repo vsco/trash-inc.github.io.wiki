@@ -3,6 +3,7 @@
 ### Context
 * [Product Brief](https://docs.google.com/document/d/1K9M0oKNbsSrqHfXep_9adT0y0H2rvaIkWDFq-5E7pLU/edit#)
 * [Research](https://docs.google.com/document/d/1FCw4ciIkwd75pDA65HlFuJwG-M3UijFfzwKn3MxF7yY/edit)
+* [Next Steps](https://docs.google.com/document/d/1FCw4ciIkwd75pDA65HlFuJwG-M3UijFfzwKn3MxF7yY/edit)
 
 ### Log in Info
 * <b>Spreadsheet:</b> trash.app email or by invitation
@@ -12,7 +13,7 @@
 * <b>Google Analytics:</b> ops@trash.app (login creds in 1P)
 * <b>Google Data Studio:</b> ops@trash.app (login creds in 1P)
 
-### Webpage — [trash.app/gimme/Stats](trash.app/gimme/Stats)
+### Webpage — [trash.app/gimme/stats](trash.app/gimme/stats)
 * <b>Users:</b> Amplitude and Google Data Studio ([Codes](https://datastudio.google.com/reporting/1qkEOytWfrCT2eIS2wIafOMTaxw8jpoW5/page/1M), [Accounts](https://datastudio.google.com/reporting/1fDuDX6qUK1AtxLmxrEnsr_HL_4olcNi0/page/1M))
 * <b>Engagement:</b> Amplitude
 * <b>Downloads:</b> Google Data Studio ([DLs/Deletions](https://datastudio.google.com/reporting/1NVjB_Ywl4CntOq5xtafCOFC7ZQJzC7Kj/page/1M), [Referrals](https://datastudio.google.com/reporting/1cZlXoHVfsk4Lq0dUsWdhB-oeiJxYV0-Y/page/1M))

@@ -4,6 +4,7 @@
 * [Product Brief](https://docs.google.com/document/d/1K9M0oKNbsSrqHfXep_9adT0y0H2rvaIkWDFq-5E7pLU/edit#)
 * [Research](https://docs.google.com/document/d/1FCw4ciIkwd75pDA65HlFuJwG-M3UijFfzwKn3MxF7yY/edit)
 * [Next Steps](https://docs.google.com/document/d/1DVRI9yRom30Oc3cktgWCyuqtsuWCaE9_RVsbM7VmAQg/edit)
+* [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1zb3chVKMMnf8sMQT2N5bBW36u_Ej5MXi)
 
 ### Log in Info
 * <b>Spreadsheet:</b> trash.app email or by invitation

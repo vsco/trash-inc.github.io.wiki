@@ -43,7 +43,7 @@
 ### Amplitude
 * [Hooks](https://docs.google.com/spreadsheets/d/1l-hjspf5aWOkxfc9obhAG3T6SdMIz7FB5ANvSn_K9gY/edit#gid=1488435332)
 * [Staff UUIDs](https://docs.google.com/spreadsheets/d/1l-hjspf5aWOkxfc9obhAG3T6SdMIz7FB5ANvSn_K9gY/edit#gid=0)
-* [Adding a Hook]()
+* [Adding a Hook](https://docs.google.com/document/d/1MtEOjpFUfemT4QWIJe8tuKcxc_MwLCqU5iGfbOl_jqU/edit)
 
 ### Other Gimme Links
 * [Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links)

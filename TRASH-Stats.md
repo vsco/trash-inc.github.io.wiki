@@ -41,7 +41,7 @@
 ### Database
 * [Connecting to the DB](https://github.com/TRASH-INC/Benny/wiki/Getting-into-the-DB)
 * [Useful Commands](https://docs.google.com/document/d/1On7Mfbga3ja5LeZHul4Kvou-Qo4LCGnIFf2B74znhFM/edit)
-* [Python Files]()
+* [Python Files](https://drive.google.com/drive/u/0/folders/1xIXtIvL7xSXxTiB4tsBtOXcejgDBJXG3)
 
 ### Amplitude
 * [Hooks](https://docs.google.com/spreadsheets/d/1l-hjspf5aWOkxfc9obhAG3T6SdMIz7FB5ANvSn_K9gY/edit#gid=1488435332)

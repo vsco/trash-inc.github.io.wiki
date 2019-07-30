@@ -3,8 +3,8 @@
 ### Context
 * [Product Brief](https://docs.google.com/document/d/1K9M0oKNbsSrqHfXep_9adT0y0H2rvaIkWDFq-5E7pLU/edit#)
 * [Research](https://docs.google.com/document/d/1FCw4ciIkwd75pDA65HlFuJwG-M3UijFfzwKn3MxF7yY/edit)
-* [Next Steps](https://docs.google.com/document/d/1DVRI9yRom30Oc3cktgWCyuqtsuWCaE9_RVsbM7VmAQg/edit)
 * [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1zb3chVKMMnf8sMQT2N5bBW36u_Ej5MXi)
+* [Next Steps](https://docs.google.com/document/d/1DVRI9yRom30Oc3cktgWCyuqtsuWCaE9_RVsbM7VmAQg/edit)
 
 ### Log in Info
 * <b>Spreadsheet:</b> trash.app email or by invitation
@@ -37,6 +37,7 @@
 * [TRASH Stats Sheet Data Sources](https://docs.google.com/spreadsheets/d/1eVHDD84NbG9b_RqIs6zxVtRWH5iz-9f8B7SvccpjSbY/edit#gid=1920763543)
 
 ### Database
+* [Connecting to the DB](https://github.com/TRASH-INC/Benny/wiki/Getting-into-the-DB)
 * [Useful Commands](https://docs.google.com/document/d/1On7Mfbga3ja5LeZHul4Kvou-Qo4LCGnIFf2B74znhFM/edit)
 * [Python Files]()
 

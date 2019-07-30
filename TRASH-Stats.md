@@ -24,13 +24,15 @@
 * [mag.trash.app](https://analytics.google.com/analytics/web/#/report-home/a122586937w204788157p198088331)
 * [trash.app](https://analytics.google.com/analytics/web/#/report-home/a122586937w205337974p198503604)
 
-### Google Data Studio Sources
+### Google Data Studio (GDS) Sources
 * [Codes](https://docs.google.com/spreadsheets/d/1Qaz6V6PuSATKjy1skQsB5wTMjV_KDWNlDNlBIQQSIf0/edit#gid=1367581213)
 * [Accounts](https://docs.google.com/spreadsheets/d/1Qaz6V6PuSATKjy1skQsB5wTMjV_KDWNlDNlBIQQSIf0/edit#gid=1240723137)
 * [Download Referrals](https://docs.google.com/spreadsheets/d/1Qaz6V6PuSATKjy1skQsB5wTMjV_KDWNlDNlBIQQSIf0/edit#gid=427347122)
 * [Downloads and Deletions](https://docs.google.com/spreadsheets/d/1Qaz6V6PuSATKjy1skQsB5wTMjV_KDWNlDNlBIQQSIf0/edit#gid=203105689)
 * [TRASH Mag](https://analytics.google.com/analytics/web/#/report-home/a122586937w204788157p198088331)
-* [TRASH Website](https://analytics.google.com/analytics/web/#/report-home/a122586937w205337974p198503604)
+* [TRASH Website](https://analytics.google.com/analytics/web/#/report-home/a122586937w205337974p198503604)<br>
+
+<b> Don't forget to update these spreadsheets after updating the main spreadsheets to see the GDS reports change on the web page!! </b>
 
 ### TRASH Stats Spreadsheet
 * [TRASH Stats Sheet](https://docs.google.com/spreadsheets/d/1Qaz6V6PuSATKjy1skQsB5wTMjV_KDWNlDNlBIQQSIf0/edit#gid=1826400564)

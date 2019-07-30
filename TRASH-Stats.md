@@ -9,7 +9,7 @@
 ### Log in Info
 * <b>Spreadsheet:</b> trash.app email or by invitation
 * <b>Amplitude:</b> trash.app email or by invitation
-* <b>Database:</b> follow these [instructions](https://github.com/TRASH-INC/Benny/wiki/Increasing-Invite-Limits-for-Existing-Users#log-into-an-aws-instance-and-start-the-psql-console) to connect to the production database
+* <b>Database:</b> follow these [instructions](https://github.com/TRASH-INC/Benny/wiki/Getting-into-the-DB) to connect to the production database
 * <b>App Store Connect:</b> ask Karina to give you a sales, finance, or admin role
 * <b>Google Analytics:</b> ops@trash.app (login creds in 1P)
 * <b>Google Data Studio:</b> ops@trash.app (login creds in 1P)
@@ -44,6 +44,9 @@
 * [Hooks](https://docs.google.com/spreadsheets/d/1l-hjspf5aWOkxfc9obhAG3T6SdMIz7FB5ANvSn_K9gY/edit#gid=1488435332)
 * [Staff UUIDs](https://docs.google.com/spreadsheets/d/1l-hjspf5aWOkxfc9obhAG3T6SdMIz7FB5ANvSn_K9gY/edit#gid=0)
 * [Adding a Hook](https://docs.google.com/document/d/1MtEOjpFUfemT4QWIJe8tuKcxc_MwLCqU5iGfbOl_jqU/edit)
+
+### AppStore Connect Analytics
+* [Walkthrough](https://docs.google.com/document/d/1rj0FaNaAwdDkhyunuaiIjJc6ohvJLmZeG_9tEr-XdpU/edit?usp=sharing)
 
 ### Other Gimme Links
 * [Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links)

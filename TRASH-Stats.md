@@ -52,5 +52,5 @@
 * [Walkthrough](https://docs.google.com/document/d/1rj0FaNaAwdDkhyunuaiIjJc6ohvJLmZeG_9tEr-XdpU/edit?usp=sharing)
 
 ### Other Gimme Links
-* [Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links)
-* [Adding Links](https://github.com/TRASH-INC/Company/wiki/Gimme-Links#how-to-make-gimme-links)
+* [Links](https://github.com/TRASH-INC/trash-inc.github.io/wiki/Gimme-Links)
+* [Adding Links](https://github.com/TRASH-INC/trash-inc.github.io/wiki/Gimme-Links#how-to-make-gimme-links)
